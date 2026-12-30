@@ -1,0 +1,10 @@
+{
+  "name": "exp01-events-and-event-loop",
+  "version": "1.0.0",
+  "description": "Experiment 1: Custom EventEmitter, DOM-like events, and Event Loop",
+  "scripts": {
+    "part1": "node 1-custom-emitter.js",
+    "part2": "node 2-dom-events.js",
+    "part3": "node 3-event-loop.js"
+  }
+}
